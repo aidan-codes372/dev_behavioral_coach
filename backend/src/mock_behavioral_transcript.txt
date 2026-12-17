@@ -1,0 +1,15 @@
+INTERVIEWER: Thanks for joining today. Let's start with a behavioral question. Tell me about a time you disagreed with a teammate on a technical decision.
+
+CANDIDATE: At my previous job, a teammate and I disagreed about whether to rebuild a feature before a release. I thought a smaller refactor was safer because we had only two weeks. I first wrote down the risks of both approaches and asked him to walk me through what he was worried about. We realized his main concern was maintainability, while mine was release risk. I proposed that we refactor the most fragile module now and create a follow-up ticket for the broader rewrite. He agreed. We shipped on time, reduced the number of bugs in that module, and the larger rewrite was completed the next sprint. The biggest lesson for me was to separate the technical disagreement from the person and make the trade-offs explicit.
+
+INTERVIEWER: Tell me about a time you made a mistake at work.
+
+CANDIDATE: Once I pushed a frontend change that broke a small part of the mobile layout. I noticed it after release when a teammate messaged me. I fixed it quickly and apologized. After that I tried to be more careful with testing.
+
+INTERVIEWER: Can you be more specific about what you changed afterward?
+
+CANDIDATE: Yes. The problem was that I had only tested the desktop breakpoint. I added a short responsive testing checklist to the pull request template and started checking the three main breakpoints before requesting review. I also added a browser test for that component. We did not see the same regression again during the next few releases.
+
+INTERVIEWER: Tell me about a time you took ownership of something that was not clearly assigned to you.
+
+CANDIDATE: Our team had a recurring issue where customer-reported bugs were getting lost between support and engineering. Nobody owned the process. I mapped the handoff, spoke with support, and created a lightweight intake template with severity, reproduction steps, screenshots, and an engineering owner. I also made a dashboard so both teams could see the status. Within about a month, the average time to reproduce reported bugs dropped from several days to roughly one day, and support stopped needing to message individual engineers for updates. I kept maintaining the process until we assigned a permanent owner.

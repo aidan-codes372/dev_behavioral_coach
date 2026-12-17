@@ -1,0 +1,2 @@
+Double-click index.html to open the interactive app in your browser.
+It works completely offline. The original source files are in source/.

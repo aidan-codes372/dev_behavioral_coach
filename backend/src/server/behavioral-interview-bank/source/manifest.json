@@ -1,0 +1,22 @@
+{
+  "product": "behavioral-interview-bank",
+  "name": "Behavioral Interview Question Bank",
+  "version": "1.0.0",
+  "created": "2026-03-09T11:01:27.620799",
+  "files": {
+    "LICENSE": "ce1e008a3e75ed7ce58d26fcbe5a79d5",
+    "README.md": "a8647fad1db105aa0aaca48b5f31f4ce",
+    "cheatsheets/quick-reference.md": "33d08700ccaa2741c7dcca99e328ad18",
+    "frameworks/answer-templates.md": "c36ac575b82752ba9fdfac9de6d3b5b6",
+    "frameworks/star-method-guide.md": "b1d02a94b59dcc15549bc099791c0edb",
+    "questions/adaptability-and-learning.md": "32977e049802c880076907849c1df0ce",
+    "questions/communication.md": "e527af78094f34aa95e40b95dfb9d34e",
+    "questions/conflict-resolution.md": "c7a7db3622e57e9a8faf3cef18f6e5ec",
+    "questions/initiative-and-ownership.md": "a4991e1e2c50ac4338995821d85d9f81",
+    "questions/leadership-and-influence.md": "fc386380ede72dd83bb14170f2a1f1c2",
+    "questions/problem-solving-and-analytical.md": "5f37f58963d512c6aa07a89229095d16",
+    "questions/teamwork-and-collaboration.md": "fad2d1cfab7349055bc46d0fa0803e51",
+    "questions/time-management-and-prioritization.md": "cc2967ec9d183a31329d442784962127",
+    "study-plan/30-day-behavioral-prep.md": "11f6134704b841bf44a6bd35d1b3ed11"
+  }
+}
